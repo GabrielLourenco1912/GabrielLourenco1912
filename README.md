@@ -1,47 +1,59 @@
-# Gabriel Lourenço | Desenvolvedor Backend
+# Gabriel Lourenço
 
-### Linguagens e Ferramentas
+**Back-end Java · Spring Boot e SQL**
 
-**Linguagens:**
+Desenvolvo APIs REST para sistemas de estoque, aprendizagem profissional e gestão de currículos. Curso Análise e Desenvolvimento de Sistemas no IFPR.
 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white)
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
+[![Portfólio](assets/readme/portfolio.svg)](https://lourencogabriel.dev) [![LinkedIn](assets/readme/linkedin.svg)](https://www.linkedin.com/in/gabriel-gomes-054275302/) [![E-mail](assets/readme/email.svg)](mailto:gabri02gomes@gmail.com)
 
-**Frameworks e Bibliotecas:**
+![Interface, servidor e banco de dados conectados por trilhas âmbar sobre fundo azul](assets/capa-perfil.webp)
 
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
-![Symfony](https://img.shields.io/badge/symfony-%23000000.svg?style=for-the-badge&logo=symfony&logoColor=white)
-![Ruby on Rails](https://img.shields.io/badge/ruby_on_rails-%23CC0000.svg?style=for-the-badge&logo=rubyonrails&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
+## Projetos em destaque
 
-**Banco de Dados:**
+### WMS SaaS · Gestão de armazéns
 
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
+_TCC no IFPR · Java 21, Spring Boot e MySQL_
 
-**Ferramentas:**
+[![Código do WMS SaaS](assets/readme/projeto-codigo.svg)](https://github.com/GabrielLourenco1912/wms-saas-backend)
 
-![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
+Implementei **reservas e rastreabilidade de estoque**. Usei bloqueio pessimista para coordenar atualizações concorrentes e idempotência para evitar reaplicar operações em retentativas. Escrevi testes com JUnit, Mockito e Testcontainers.
 
-**Dados:**
+_O link abre uma versão pública anterior do TCC, com código dos módulos de estoque e inventário._
 
-![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=Databricks&logoColor=white)
-<br>
-<div align="center">
-  <h2>Contato</h2>
-</div>
-<div align="center">
-  <a href="https://linkedin.com/in/gabriel-gomes-054275302" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
-  </a>
-  <a href="mailto:gabri02gomes@gmail.com">
-    <img src="https://img.shields.io/badge/-Email-%23D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
-  </a>
-</div>
+### Auto Candidate · Gestão de currículos e vagas
+
+_Projeto pessoal · Java 21, Spring Boot, MySQL e Flutter_
+
+[![Código do back-end do Auto Candidate](assets/readme/projeto-codigo.svg)](https://github.com/GabrielLourenco1912/auto-candidate-back) [![App Prumo](assets/readme/projeto-prumo.svg)](https://github.com/GabrielLourenco1912/auto-candidate-mobile) [![Infraestrutura e deploy do Auto Candidate](assets/readme/projeto-deploy.svg)](https://github.com/GabrielLourenco1912/auto-candidate-infra)
+
+Desenvolvi o back-end de perfis, currículos e vagas. Integrei o app Prumo por **REST** e disponibilizei ferramentas via **Model Context Protocol (MCP)** no mesmo serviço. Configurei o pipeline de entrega com GitHub Actions e Docker Compose.
+
+![O Prumo via REST e os clientes MCP acessam o mesmo back-end Spring Boot, que persiste dados no MySQL.](assets/readme/auto-candidate-arquitetura.svg)
+
+### INAT · Plataforma de aprendizagem profissional
+
+_Extensão do IFPR com o INAT · Java, Spring Boot, TypeScript e Next.js_
+
+[![Código do back-end do INAT](assets/readme/projeto-codigo.svg)](https://github.com/INAT-Instituto-Nacional-do-Trabalhador/backend-inat)
+
+Desenvolvi APIs e funcionalidades do portal para **gestão de turmas e frequência**. Implementei validações de conflitos de horário e regras de presença vinculadas a avaliações e prazos.
+
+### Microsserviços · Clientes, produtos e transações
+
+_Projeto acadêmico · Java, Spring Boot e RabbitMQ_
+
+[![Código do projeto de microsserviços](assets/readme/projeto-codigo.svg)](https://github.com/GabrielLourenco1912/Microsservicos)
+
+Desenvolvi o **serviço de transações** e o integrei via RabbitMQ aos serviços de clientes em Laravel e de produtos em Rails. Preparei o ambiente de execução conjunta com Docker Compose.
+
+## Tecnologias
+
+- **Back-end e integrações** · Java 21, Spring Boot, Spring Security, APIs REST, MCP e RabbitMQ
+- **Persistência** · SQL, JPA, Hibernate, MySQL, PostgreSQL e Flyway
+- **Testes e entrega** · JUnit, Mockito, Testcontainers, Docker Compose e GitHub Actions
+- **Web e mobile** · TypeScript, React, Next.js, Flutter e Dart
+
+## Experiência
+
+- **Cattalini Terminais Marítimos** · Jovem aprendiz em Negócios e Projetos de TI. Documento requisitos, mapeio fluxos em BPMN e apoio o acompanhamento de indicadores operacionais no Qlik Sense.
+- **Louis Dreyfus Company** · Estagiário de Melhoria Contínua e Processos. Preparei dados operacionais com Python e Databricks, desenvolvi painéis no Power BI e automatizei rotinas da fábrica com Power Automate.

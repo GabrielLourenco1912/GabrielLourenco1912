@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="32" viewBox="0 0 82 32" role="img" aria-labelledby="title">
+  <title id="title">Código</title>
+  <rect x=".5" y=".5" width="81" height="31" rx="7.5" fill="#142746" stroke="#FFC577"/>
+  <path d="m14 12-4 4 4 4m5-8 4 4-4 4m-1-9-3 10" fill="none" stroke="#FFC577" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="28" y="20.5" fill="#F4F7FC" font-family="system-ui, Segoe UI, sans-serif" font-size="12" font-weight="700">Código</text>
+</svg>
